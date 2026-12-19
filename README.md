@@ -36,7 +36,7 @@ Die APK liegt danach unter `app/build/outputs/apk/release/`. Ohne eigenen Schlü
 
 ## Releases und Signatur
 
-Jeder Push auf `main` baut die APK mit GitHub Actions (Download unter *Actions → Build APK → Artifacts*). Ein Tag wie `v0.2.0` erstellt zusätzlich ein Release mit der APK.
+Jeder Push auf `main` baut die APK mit GitHub Actions (Download unter *Actions → Build APK → Artifacts*). Die Release-Version steht in der Datei `VERSION`. Gibt es für diese Version noch kein Release, erstellt der Build eines und hängt die APK an. Für ein neues Release also `VERSION` erhöhen, z. B. auf `0.2.0`, und pushen. Ein Tag wie `v0.2.0` funktioniert ebenfalls.
 
 Damit Updates sich über eine bestehende Installation installieren lassen, muss jede Version mit demselben Schlüssel signiert sein. Dafür im Repository unter *Settings → Secrets and variables → Actions* vier Secrets anlegen:
 
