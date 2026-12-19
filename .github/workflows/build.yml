@@ -91,7 +91,7 @@ jobs:
           APK=$(ls app/build/outputs/apk/release/*.apk | head -n 1)
           APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -n 1)
           "$APKSIGNER" verify --print-certs "$APK" | tee certs.txt
-          FP=$(grep -m1 "certificate SHA-256 digest" certs.txt | awk -F': ' '{print $2}')
+          FP=$(grep -m1 "certificate SHA-256 digest" certs.txt | sed 's/.*digest: //')
           echo "::notice::Signing certificate SHA-256: $FP"
 
       - name: Rename APK
