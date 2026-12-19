@@ -58,3 +58,9 @@ Ohne diese Secrets wird mit einem temporären Schlüssel signiert. Dann musst du
 ## Technik
 
 Kotlin, Jetpack Compose mit Material 3, Room (SQLite), DataStore. Keine Google Play Services, kein Firebase, keine Analytics. Der Build-Workflow prüft bei jedem Lauf, dass die APK keine `INTERNET`-Berechtigung enthält.
+
+## Lizenz
+
+Copyright (C) 2026 Nero8Eye
+
+Kuchizeedel ist freie Software unter der [GNU General Public License Version 3](LICENSE). Du darfst die App verwenden, verändern und weitergeben. Wer eine veränderte Version verteilt, muss deren Quellcode ebenfalls unter der GPL-3.0 offenlegen.
